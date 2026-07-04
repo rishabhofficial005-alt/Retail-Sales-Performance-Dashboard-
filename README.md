@@ -4,8 +4,9 @@
 An end-to-end Power BI dashboard analyzing 3,500+ retail transactions (2020–2024) across products, promotions, and customer regions — built to surface revenue drivers, product performance, and period-over-period trends for retail decision-making.
 
 <img width="598" height="340" alt="image" src="https://github.com/user-attachments/assets/0ba5b47b-ac31-45b1-8dd4-5388760ebbe2" />
-<img width="654" height="335" alt="image" src="https://github.com/user-attachments/assets/8be5f21a-80d7-472b-bc08-bd479ac65127" />
-<img width="656" height="338" alt="image" src="https://github.com/user-attachments/assets/56a0ed73-e5bc-4987-82cf-bb7c70a801ed" />
+<img width="851" height="335" alt="image" src="https://github.com/user-attachments/assets/c6a979d8-c594-4d1e-bc1a-3740805dd112" />
+<img width="852" height="340" alt="image" src="https://github.com/user-attachments/assets/7916c130-44f4-47b5-8cd2-3b4d6b6b74c0" />
+
 
 
 
