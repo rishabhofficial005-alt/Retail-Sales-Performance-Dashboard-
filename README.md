@@ -7,6 +7,8 @@ An end-to-end Power BI dashboard analyzing 3,500+ retail transactions (2020–20
 
 <img width="851" height="335" alt="image" src="https://github.com/user-attachments/assets/c6a979d8-c594-4d1e-bc1a-3740805dd112" />
 <img width="852" height="340" alt="image" src="https://github.com/user-attachments/assets/7916c130-44f4-47b5-8cd2-3b4d6b6b74c0" />
+<img width="624" height="340" alt="image" src="https://github.com/user-attachments/assets/6a8c0239-8604-4a20-a9c7-159bb38164d3" />
+
 
 
 
